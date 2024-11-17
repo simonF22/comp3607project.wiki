@@ -26,4 +26,4 @@ Key objectives of the AJS:
 * Feedback Generation: Producing a comprehensive PDF report that details test results (passed/failed), provides corrective feedback for failed tests, and assigns an overall score based on the assignment rubric.
 * Performance Evaluation: Running test cases to validate the system's effectiveness and ensuring comprehensive assessment coverage.
 
-The purpose of this project is to make evaluating OOP1 programming assignments easier and more accurate. The Automated Judge System (AJS) will automatically check the submitted code and provide useful feedback to students and instructors.
+The purpose of this project is to make evaluating OOP1 programming assignments easier and more accurate. The Automated Judge System (AJS) will automatically check the submitted code and provide useful feedback to students and Lecturers.
