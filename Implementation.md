@@ -36,4 +36,11 @@ The report will be saved in the respective student submission folder
 
 The application runs on a command-line interface (CLI).
 
-Note: This is not a GUI-based program; all interactions are via text prompts in the terminal or command prompt.
+***
+
+
+# Important Notes: 
+
+This is not a GUI-based program; all interactions are via text prompts in the terminal or command prompt.
+
+Due to a **bug** with not detecting the classpaths at runtime, you MUST run the app and AGAIN enter the address of the zipped folder without deleting extractedSubmissions from the working directory.
