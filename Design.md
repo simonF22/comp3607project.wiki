@@ -232,3 +232,10 @@ The JavaEvaluator class depends on the EvaluationObserver interface for notifyin
 
 `JavaEvaluator evaluator = new JavaEvaluator();
  evaluator.addObserver(new ConsoleLoggerObserver());`
+
+
+***
+
+## Class Diagram
+
+[uml class diagram](https://lucid.app/lucidchart/46fd704d-c6a8-4130-b59b-896184d346d0/edit?viewport_loc=-3728%2C-1598%2C3410%2C1526%2C0_0&invitationId=inv_b7ce0756-4321-44d5-9a70-ad24c9905886)
