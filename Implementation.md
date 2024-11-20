@@ -1,3 +1,10 @@
+# Setup Requirements
+
+Prepare a ZIP folder containing the submissions to be graded with an accessible file path  (e.g., C:\Users\Admin\Desktop\submissions.zip).
+
+***
+
+
 # How to Run
 
 * Locate the App.class file in the source directory.
