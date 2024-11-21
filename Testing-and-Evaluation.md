@@ -6,16 +6,10 @@ ChatBotStrategy Test - checks for correct field name, field types.
 
 ChatBotPlatform Strategy Test - tests method name, return type and parameters
 
-PDFGenerator Test - 
+PDFGenerator Test - tests that a pdf generated given a sample test
 
-ScoreCalculator Test -
+ScoreCalculator Test - Tests if expected Score is the same as the sample data given
 
-ZipHandler Test - 
+ZipHandler Test - test that zip files are unzipped and in the correct directory.
 
  
-
-
-
-
-***
-# Test Suites:
